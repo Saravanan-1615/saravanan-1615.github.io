@@ -19,7 +19,7 @@ saravanan-1615.github.io/
 ├── styles.css          # CSS styling and responsiveness
 ├── script.js           # JavaScript for interactivity
 ├── assets/            # Images and other assets
-│   ├── profile.jpg    # Profile image (add your photo here)
+│   ├── profile.png    # Profile image (add your photo here)
 │   └── README.md      # Asset instructions
 └── README.md          # This file
 ```
@@ -27,7 +27,7 @@ saravanan-1615.github.io/
 ## 🛠️ Setup Instructions
 
 1. **Add Your Profile Image**
-   - Save your profile photo as `profile.jpg` in the `assets/` folder
+   - Save your profile photo as `profile.png` in the `assets/` folder
    - Recommended size: 400x400px (square)
    - Supported formats: JPG, JPEG, or PNG
 
